@@ -12,6 +12,8 @@ Para a elaboração de mapas online, é necessário buscar arquivos vetoriais. A
 
 * **[Ministério do Meio Ambiente](http://www.mma.gov.br/governanca-ambiental/geoprocessamento)**: Unidades de conservação, biomas, bacias hidrográficas, vias de transporte, hidrografia, telefonia, usinas elétricas, meios de comunicação, desmatamento na Amazônia
 
+* **[CECAV - ICMBio](http://www.icmbio.gov.br/cecav/downloads/mapas.html)**: Localização das cavernas no Brasil
+
 * **INPE - Ministério da Ciência, Tecnologia e Informação**
   * **[Prodes](http://www.dpi.inpe.br/prodesdigital/dadosn/)**: Desmatamento anual na Amazônia
   * **[Degrad](http://www.obt.inpe.br/degrad/dados/)**: Degradação anual Florestal na Amazônia
@@ -23,6 +25,10 @@ Para a elaboração de mapas online, é necessário buscar arquivos vetoriais. A
 * **[S.O.S Mata Atlântica](http://mapas.sosma.org.br/)**: Remanescentes da Mata Atlântica separados por tipo, áreas de proteção ambiental, fisionomias vegetais originais
 
 * **[Imazon](http://www.imazongeo.org.br/doc/downloads.php)**: Alertas de desmatamento, frigoríficos, eixos de transporte de madeira, polos de produção de madeira na Amazônia
+
+## Governos Estaduais
+
+* **[SIEG - Goiás](http://www2.sieg.go.gov.br/post/ver/171319)**: Clima, uso do solo, educação, geologia, infraestrutura, recursos hídricos, biodiversidade
 
 ## Prefeituras municipais
 
